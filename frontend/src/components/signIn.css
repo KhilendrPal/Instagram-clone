@@ -1,0 +1,33 @@
+.signIn{
+     background-image: url('../img/Background.jpeg');
+     background-size: cover;
+     flex: 1;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+}
+.loginForm{
+    background-color: #fff;
+    padding: 30px;
+    border: 1px solid rbg(129 ,121,121);
+    border-radius: 1px;
+}
+.loginForm2{
+     background-color: #fff;
+    padding: 30px;
+    margin: 4px;
+    border: 1px solid rbg(129 ,121,121);
+    border-radius: 1px;
+
+}
+#login-btn{
+    background-color: #1773ea;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-weight: bold;
+    padding: 5px 10px;
+    /* width: 80%; */
+    cursor: pointer;
+    margin-top: 8px;
+}
